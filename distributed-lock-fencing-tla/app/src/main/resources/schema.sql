@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS lease (
+    name VARCHAR(64) PRIMARY KEY,
+    holder VARCHAR(64) NOT NULL,
+    token BIGINT NOT NULL,
+    expires_at TIMESTAMPTZ NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS document (
+    id VARCHAR(64) PRIMARY KEY,
+    content VARCHAR(256) NOT NULL,
+    token BIGINT NOT NULL
+);
