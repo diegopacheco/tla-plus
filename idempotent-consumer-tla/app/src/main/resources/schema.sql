@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS wallet (
+    id BIGINT PRIMARY KEY,
+    balance BIGINT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS inbox (
+    message_id UUID PRIMARY KEY
+);
